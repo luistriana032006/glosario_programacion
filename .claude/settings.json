@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion status)",
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion log --oneline -3)",
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion diff components/search-bar.tsx)",
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion remote -v)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion remote set-url origin git@github.com:luistriana032006/glosario_programacion.git)",
+      "Bash(git -C /home/luis-triana/Documents/glosario_programacion/glosario_programacion push origin main)"
+    ]
+  }
+}
